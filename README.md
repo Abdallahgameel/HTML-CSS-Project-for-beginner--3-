@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DevChallenges.io - Join Our Newsletter
 
 ![Thumbnail for the Join Our Newsletter coding challenge](./thumbnail.jpg)
@@ -96,3 +97,6 @@ We value feedback and are always looking to improve our challenges and platform.
 This challenge is completely free. Please share it with anyone who would find it useful for practice.
 
 **Enjoy building!** 🚀
+=======
+# HTML-CSS-Project-for-beginner-3
+>>>>>>> 45ea17fbb047ece5d25691928a703358004f12db
